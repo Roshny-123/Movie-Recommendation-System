@@ -1,0 +1,9 @@
+# Java compiled files
+*.class
+
+# Oracle JDBC driver (download separately; do not commit)
+ojdbc*.jar
+
+# Local/editor files
+.DS_Store
+Thumbs.db
